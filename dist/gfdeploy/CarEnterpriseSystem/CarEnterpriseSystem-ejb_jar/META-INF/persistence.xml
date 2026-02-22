@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="http://xmlns.jcp.org/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence
+                                 http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd"
+             version="2.1">
+             
+    <persistence-unit name="CarEnterpriseSystem-ejbPU" transaction-type="JTA">
+        <jta-data-source>jdbc/sample</jta-data-source>
+        <class>com.carsalessystem.entity.Staff</class>
+        <class>com.carsalessystem.entity.Salesman</class>
+        <class>com.carsalessystem.entity.Customer</class>
+        <class>com.carsalessystem.entity.Car</class>
+        <class>com.carsalessystem.entity.Sale</class>
+        <class>com.carsalessystem.entity.Payment</class>
+        <class>com.carsalessystem.entity.Feedback</class>
+        
+        <properties>
+            <property name="javax.persistence.schema-generation.database.action" value="none"/>
+            <property name="eclipselink.logging.level" value="FINE"/>
+            <property name="eclipselink.ddl-generation" value="none"/>
+            <property name="eclipselink.ddl-generation.output-mode" value="database"/>
+        </properties>
+    </persistence-unit>
+</persistence>

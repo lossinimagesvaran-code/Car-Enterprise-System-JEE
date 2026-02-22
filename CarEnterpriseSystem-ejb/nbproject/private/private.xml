@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Lossini/OneDrive/Documents/NetBeansProjects/CarEnterpriseSystem/CarEnterpriseSystem-ejb/src/java/com/carsalessystem/entity/Feedback.java</file>
+            <file>file:/C:/Users/Lossini/OneDrive/Documents/NetBeansProjects/CarEnterpriseSystem/CarEnterpriseSystem-ejb/src/java/com/carsalessystem/session/FeedbackFacade.java</file>
+            <file>file:/C:/Users/Lossini/OneDrive/Documents/NetBeansProjects/CarEnterpriseSystem/CarEnterpriseSystem-ejb/src/java/com/carsalessystem/entity/Salesman.java</file>
+            <file>file:/C:/Users/Lossini/OneDrive/Documents/NetBeansProjects/CarEnterpriseSystem/CarEnterpriseSystem-ejb/src/java/com/carsalessystem/session/SalesmanFacade.java</file>
+            <file>file:/C:/Users/Lossini/OneDrive/Documents/NetBeansProjects/CarEnterpriseSystem/CarEnterpriseSystem-ejb/src/java/com/carsalessystem/entity/Staff.java</file>
+            <file>file:/C:/Users/Lossini/OneDrive/Documents/NetBeansProjects/CarEnterpriseSystem/CarEnterpriseSystem-ejb/src/java/com/carsalessystem/entity/Car.java</file>
+            <file>file:/C:/Users/Lossini/OneDrive/Documents/NetBeansProjects/CarEnterpriseSystem/CarEnterpriseSystem-ejb/src/java/com/carsalessystem/session/AbstractFacade.java</file>
+            <file>file:/C:/Users/Lossini/OneDrive/Documents/NetBeansProjects/CarEnterpriseSystem/CarEnterpriseSystem-ejb/src/java/com/carsalessystem/session/SaleFacade.java</file>
+            <file>file:/C:/Users/Lossini/OneDrive/Documents/NetBeansProjects/CarEnterpriseSystem/CarEnterpriseSystem-ejb/src/java/com/carsalessystem/entity/Payment.java</file>
+            <file>file:/C:/Users/Lossini/OneDrive/Documents/NetBeansProjects/CarEnterpriseSystem/CarEnterpriseSystem-ejb/src/java/com/carsalessystem/session/PaymentFacade.java</file>
+            <file>file:/C:/Users/Lossini/OneDrive/Documents/NetBeansProjects/CarEnterpriseSystem/CarEnterpriseSystem-ejb/src/java/com/carsalessystem/entity/Sale.java</file>
+            <file>file:/C:/Users/Lossini/OneDrive/Documents/NetBeansProjects/CarEnterpriseSystem/CarEnterpriseSystem-ejb/src/java/com/carsalessystem/entity/Customer.java</file>
+            <file>file:/C:/Users/Lossini/OneDrive/Documents/NetBeansProjects/CarEnterpriseSystem/CarEnterpriseSystem-ejb/src/java/com/carsalessystem/session/CustomerFacade.java</file>
+            <file>file:/C:/Users/Lossini/OneDrive/Documents/NetBeansProjects/CarEnterpriseSystem/CarEnterpriseSystem-ejb/src/java/com/carsalessystem/session/CarFacade.java</file>
+            <file>file:/C:/Users/Lossini/OneDrive/Documents/NetBeansProjects/CarEnterpriseSystem/CarEnterpriseSystem-ejb/src/java/com/carsalessystem/session/StaffFacade.java</file>
+        </group>
+    </open-files>
+</project-private>
